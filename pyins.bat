@@ -1,0 +1,1 @@
+pyinstaller index.py --onefile --noconsole --exclude-module numpy --exclude-module pandas --exclude-module csv --icon=favicon.ico
